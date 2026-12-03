@@ -1,0 +1,54 @@
+name: Update GitHub Profile Analytics
+
+on:
+  push:
+    paths:
+      - ".github/workflows/update-profile-analytics.yml"
+  schedule:
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  render-profile-cards:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Render profile cards and tech-stack badges
+        uses: seijikohara/profile-cards-action@v1
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          username: ${{ github.repository_owner }}
+          cards: overview,momentum,contributions,lifetime,composition,rhythm,cadence,repositories,portfolio,languages
+          output-dir: assets
+          themes: light,dark
+          palette: green
+          legend: scale
+          commit: true
+          commit-message: "chore(profile): refresh GitHub analytics cards [skip ci]"
+          badges: |
+            Facebook
+            Instagram
+            LinkedIn
+            Gmail
+            Vercel
+            JavaScript
+            TypeScript
+            Python
+            React
+            Tailwind CSS
+            Radix UI
+            FastAPI
+            JWT
+            Next.js
+            Node.js
+            PostgreSQL
+            Firebase
+            Canva
+            Adobe
+            NVIDIA
+            Meta
