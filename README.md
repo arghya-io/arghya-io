@@ -10,6 +10,13 @@
   <a href="https://www.facebook.com/profile.php?id=61586582866947"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/facebook.dark.svg" /><img src="./assets/badges/facebook.light.svg" alt="Facebook" /></picture></a> <a href="https://www.instagram.com/arghya_sw7"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/instagram.dark.svg" /><img src="./assets/badges/instagram.light.svg" alt="Instagram" /></picture></a> <a href="https://www.linkedin.com/in/arghyadeep-low-320632392"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/linkedin.dark.svg" /><img src="./assets/badges/linkedin.light.svg" alt="LinkedIn" /></picture></a> <a href="mailto:dev.blueorbit@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/gmail.dark.svg" /><img src="./assets/badges/gmail.light.svg" alt="Gmail" /></picture></a>
 </p>
 
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=arghya-io&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=arghya-io&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=arghya-io&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+
+</p>
+
 ## 💫 About Me
 
 I’m a tech enthusiast focused on building practical, scalable products using modern web technologies and clean architecture. I enjoy turning ideas into real-world applications, with a growing interest in AI-powered tools and developer-centric solutions.
