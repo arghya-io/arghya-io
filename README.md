@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/arghya-io">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=1000&color=11D452&center=true&vCenter=true&width=620&lines=Tech+enthusiast+%7C+Product+builder;Building+MediFlow+%E2%80%94+Clinic+%26+Hospital+Management;Next.js+%C2%B7+Tailwind+%C2%B7+shadcn%2Fui+%C2%B7+AI-powered+tools" alt="Typing animation: tech enthusiast, product builder, building MediFlow" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3500&pause=1000&color=11D452&center=true&vCenter=true&width=620&lines=Tech+enthusiast+%7C+Product+builder;Building+d.+Events+%E2%80%94+Event+%26+Management+26%+Software;Next.js+%C2%B7+Tailwind+%C2%B7+shadcn%2Fui+%C2%B7+AI-powered+tools" alt="Typing animation: tech enthusiast, product builder, building MediFlow" />
   </a>
 </p>
 
